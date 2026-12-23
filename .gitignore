@@ -441,3 +441,7 @@ MANIFEST
 *.xls
 *.xlsx
 *.csv
+*.parquet
+*.png
+databases/
+*~lock*
